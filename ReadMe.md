@@ -1,9 +1,3 @@
-Absolutely. Here’s a **clean, honest README** that matches what `ccli` actually is and how it’s meant to be used — no framework hype, no lies.
-
-You can drop this straight into `ReadMe.md`.
-
----
-
 # ccli
 
 **ccli** is a small C library for building command-line tools using a **router-style** design.
